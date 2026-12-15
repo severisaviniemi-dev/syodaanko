@@ -1,5 +1,5 @@
 window.MENUS = {
-  "updated": "2026-12-14T18:07:07Z",
+  "updated": "2026-12-15T22:20:20Z",
   "restaurants": [
     {
       "id": "0436",
@@ -7,43 +7,6 @@ window.MENUS = {
       "campus": "Yliopistonranta",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/ita-suomen-yliopistocanthia/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "hours": "10:30–13:30",
-          "menus": [
-            {
-              "name": "Kasviskeitto",
-              "price": "Op 1,46 € / Hk 4,59 € / Vieras 4,59€",
-              "items": [
-                "Savujuustokeittoa (A, G, ILM, L)",
-                "Paahdettuja siemeniä (G, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "Kasvislounas",
-              "price": "Op 1,87 € / Hk 5,03€ / Vieras 5,03€",
-              "items": [
-                "Palermon pastavuokaa mifulla (*, A, ILM, L)"
-              ]
-            },
-            {
-              "name": "Kotiruokalounas",
-              "price": "Op 2,95 € / Hk 6,19€ / Vieras 6,22€",
-              "items": [
-                "Broileripyöryköitä (*, A, L, M, VS)",
-                "Omenalla maustettua currykastiketta (*, A, G, ILM, L)",
-                "Tummaa riisiä (*, G, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "Pieni makea ihanuus",
-              "price": "Op 0,66 € / Hk 0,66€ / Vieras 1,40 €",
-              "items": [
-                "Omena-pannacottapiirasta (A, L)"
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "hours": "10:30–13:30",
@@ -77,14 +40,7 @@ window.MENUS = {
               "items": [
                 "Paahdettua kirjolohta (*, A, G, ILM, L, M)",
                 "Sitruunamajoneesia (A, G, ILM, L)",
-                "Dijon-perunamuusia (*, A, G, ILM, L)"
-              ]
-            },
-            {
-              "name": "Pieni makea ihanuus",
-              "price": "Op 0,66 € / Hk 0,66€ / Vieras 1,40 €",
-              "items": [
-                "Päärynä-jogurttipannacottaa (A, G, L)"
+                "Perunamuusia (*, A, G, ILM, L)"
               ]
             }
           ]
@@ -97,7 +53,7 @@ window.MENUS = {
               "name": "Kasviskeitto",
               "price": "Op 1,46 € / Hk 4,59 € / Vieras 4,59€",
               "items": [
-                "Luomuohrasuurimopuuroa\n (*, A, ILM, L)",
+                "Riisipuuroa (*, A, ILM, L)",
                 "Mehukeittoa (G, L, M, Veg)",
                 "Edamjuustoa (A, G, L)"
               ]
@@ -190,51 +146,6 @@ window.MENUS = {
       "campus": "Yliopistonranta",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/ita-suomen-yliopistosnellmania/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "hours": "10:30–13:30",
-          "menus": [
-            {
-              "name": "Kasviskeitto",
-              "price": "Opiskelija 1,46 € / Henkilökunta 4,59€ / Vierailija 4,59 €",
-              "items": [
-                "Puutarhurin juuressosekeittoa (*, A, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "Kasvislounas",
-              "price": "Opiskelija 1,87 € / Henkilökunta 5,03 € / Vierailija 5,03€",
-              "items": [
-                "Pennepastaa, vuohenjuustoa ja tomaattia (*, A, ILM, L, VS)"
-              ]
-            },
-            {
-              "name": "Kotiruokalounas",
-              "price": "Opiskelija 2,95 € / Henkilökunta 6,19 € / Vierailija 6,22 €",
-              "items": [
-                "Tandoorikanaa jogurttikastikkeessa (*, A, G, L)",
-                "Tummaa riisiä (*, G, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "Annosruoka",
-              "price": "Opiskelija 5,60 € / Henkilökunta 9,05 € / Vierailija 12,50 €",
-              "items": [
-                "Rapeaa kanaa korealaisittain - Chicken Gochujang (A, L, M)",
-                "Limemajoneesia (A, G, L)",
-                "Paistettua nuudelia, kasviksia ja pähkinää (A, L, M)",
-                "Mango-sitruunashotti (G, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "Pieni makea ihana",
-              "price": "Opiskelija 0,66€ / Henkilökunta 0,66 € / Vierailija 1,40 €",
-              "items": [
-                "Suklaamoussea, kinuskia ja pähkinää (A, G, L)"
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "hours": "10:30–13:30",
@@ -421,52 +332,6 @@ window.MENUS = {
       "campus": "Yliopistonranta",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/tietoteknia/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "hours": "10:30–14:00",
-          "menus": [
-            {
-              "name": "LOUNAS BUFFA",
-              "price": "13,30€ / opisk.3,10 €",
-              "items": [
-                "Quornia tomaattikastikkeessa (*, A, G, ILM, L, M, VS)",
-                "Luomutäysjyväpastaa\n (*, A, ILM, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "LOUNAS BUFFA",
-              "price": "13,30€ / opisk. 3,10 €",
-              "items": [
-                "Bolognesekastiketta (*, A, G, L, M, VS)",
-                "Luomutäysjyväpastaa\n (*, A, ILM, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "LOUNAS BUFFA",
-              "price": "13,30€ / opisk. 3,10€",
-              "items": [
-                "Aasialainen kalapihvi (A, G, ILM, L)",
-                "Wasabilla maustettua hernejogurttia (*, A, G, ILM, L)",
-                "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "LOUNAS BUFFA",
-              "price": "13,30 €",
-              "items": [
-                "Porsaan lehtipihvi (G, L, M)",
-                "Valkosipuli-persiljavoita (A, G, L, VS)"
-              ]
-            },
-            {
-              "name": "JÄLKKÄRI",
-              "price": "Opisk. 1,80€",
-              "items": [
-                "Mustaherukkamoussea\n (A, G, L, M, Veg)"
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "hours": "10:30–14:00",
