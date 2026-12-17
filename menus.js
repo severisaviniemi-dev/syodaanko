@@ -1,5 +1,5 @@
 window.MENUS = {
-  "updated": "2026-12-16T13:48:47Z",
+  "updated": "2026-12-17T08:59:51Z",
   "restaurants": [
     {
       "id": "0436",
@@ -8,44 +8,6 @@ window.MENUS = {
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/ita-suomen-yliopistocanthia/",
       "days": [
         {
-          "date": "2026-12-16",
-          "hours": "10:30–13:30",
-          "menus": [
-            {
-              "name": "Kasviskeitto",
-              "price": "Op 1,46 € / Hk 4,59 € / Vieras 4,59€",
-              "items": [
-                "Riisipuuroa (*, A, ILM, L)",
-                "Mehukeittoa (G, L, M, Veg)",
-                "Edamjuustoa (A, G, L)"
-              ]
-            },
-            {
-              "name": "Kasvislounas",
-              "price": "Op 1,87 € / Hk 5,03€ / Vieras 5,03€",
-              "items": [
-                "Tofua, kasviksia ja pähkinää -Tahu goreng Indonesia (*, A, G, ILM, L, M, Veg, VS)",
-                "Tummaa riisiä (*, G, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "Kotiruokalounas",
-              "price": "Op 2,95 € / Hk 6,19€ / Vieras 6,22€",
-              "items": [
-                "Lindströminpihvejä (*, G, L, M)",
-                "Valkosipulijogurttia (*, A, G, ILM, L, VS)"
-              ]
-            },
-            {
-              "name": "Pieni makea ihanuus",
-              "price": "Op 0,66 € / Hk 0,66€ / Vieras 1,40 €",
-              "items": [
-                "Puutarhamarja-ruismurupaistosta & kermavaahtoa (A, L)"
-              ]
-            }
-          ]
-        },
-        {
           "date": "2026-12-17",
           "hours": "10:30–13:30",
           "menus": [
@@ -53,7 +15,7 @@ window.MENUS = {
               "name": "Kasviskeitto",
               "price": "Op 1,46 € / Hk 4,59 € / Vieras 4,59€",
               "items": [
-                "Vegaanista hernesosekeittoa (*, A, G, ILM, L, M, Veg)",
+                "Juustoista kasvissosekeittoa (*, A, G, ILM, L)",
                 "Paahdettuja siemeniä (G, L, M, Veg)"
               ]
             },
@@ -78,7 +40,7 @@ window.MENUS = {
               "name": "Pieni makea ihanuus",
               "price": "Op 0,66 € / Hk 0,66€ / Vieras 1,40 €",
               "items": [
-                "Suklaamoussea, kinuskia ja pähkinää (A, G, L)"
+                "Puutarhamarja-ruismurupaistosta & kermavaahtoa (A, L)"
               ]
             }
           ]
@@ -106,50 +68,6 @@ window.MENUS = {
       "campus": "Yliopistonranta",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/ita-suomen-yliopistosnellmania/",
       "days": [
-        {
-          "date": "2026-12-16",
-          "hours": "10:30–13:30",
-          "menus": [
-            {
-              "name": "Kasviskeitto",
-              "price": "Opiskelija 1,46 € / Henkilökunta 4,59€ / Vierailija 4,59 €",
-              "items": [
-                "Juustoista peruna-pinaattisosekeittoa\n (*, A, G, ILM, L)",
-                "Paahdettuja siemeniä (G, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "Kasvislounas",
-              "price": "Opiskelija 1,87 € / Henkilökunta 5,03 € / Vierailija 5,03€",
-              "items": [
-                "Luomutofua ja kasviksia teriyakikastikkeessa (*, A, G, ILM, L, M, Veg, VS)",
-                "Tummaa riisiä (*, G, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "Kotiruokalounas",
-              "price": "Opiskelija 2,95 € / Henkilökunta 6,19 € / Vierailija 6,22 €",
-              "items": [
-                "Kylmäsavukirjolohikiusausta (*, A, G, ILM, L)"
-              ]
-            },
-            {
-              "name": "Annosruoka",
-              "price": "Opiskelija 5,60 € / Henkilökunta 9,05 € / Vierailija 12,50 €",
-              "items": [
-                "Pinsa, kurpitsaa ja vegaanista Ndujaa (A, L, M, Veg, VS)",
-                "Mango-sitruunashotti (G, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "Pieni makea ihana",
-              "price": "Opiskelija 0,66€ / Henkilökunta 0,66 € / Vierailija 1,40 €",
-              "items": [
-                "Passionpannacottaa (A, G, L)"
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-12-17",
           "hours": "10:30–13:30",
@@ -241,57 +159,6 @@ window.MENUS = {
       "campus": "Yliopistonranta",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/tietoteknia/",
       "days": [
-        {
-          "date": "2026-12-16",
-          "hours": "10:30–14:00",
-          "menus": [
-            {
-              "name": "PÄIVÄN SOPPA",
-              "price": "11,00€ / opisk. 3,10€",
-              "items": [
-                "Vuohenjuusto-tomaattikeittoa (A, G, L)"
-              ]
-            },
-            {
-              "name": "LOUNAS BUFFA",
-              "price": "13,30€ / opisk.3,10 €",
-              "items": [
-                "Chili con Vege Unlimited® jauhismurusta (*, A, ILM, L, M, Veg, VS)",
-                "Tummaa riisiä (*, G, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "LOUNAS BUFFA",
-              "price": "13,30€ / opisk. 3,10 €",
-              "items": [
-                "Tonnikala-pastavuokaa (*, A, ILM, L, VS)"
-              ]
-            },
-            {
-              "name": "LOUNAS BUFFA",
-              "price": "13,30€ / opisk. 3,10€",
-              "items": [
-                "Makkaravalikoima (A, L, M)",
-                "Perunamuusia (*, A, G, ILM, L)"
-              ]
-            },
-            {
-              "name": "LOUNAS BUFFA",
-              "price": "13,30 €",
-              "items": [
-                "Paahdettua broileria, kirsikkatomaatteja ja pinaattia\n (G, L, M)",
-                "Guacamolea (A, G, L)"
-              ]
-            },
-            {
-              "name": "JÄLKKÄRI",
-              "price": "Opisk. 1,80€",
-              "items": [
-                "Suklaamoussea ja paahdettua valkosuklaata (A, G)"
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-12-17",
           "hours": "10:30–14:00",
