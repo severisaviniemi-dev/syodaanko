@@ -1,5 +1,5 @@
 window.MENUS = {
-  "updated": "2026-12-25T09:39:09Z",
+  "updated": "2026-12-26T09:12:46Z",
   "restaurants": [
     {
       "id": "0436",
@@ -14,11 +14,6 @@ window.MENUS = {
       "campus": "Yliopistonranta",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/ita-suomen-yliopistosnellmania/",
       "days": [
-        {
-          "date": "2026-12-25",
-          "hours": "10:30–13:30",
-          "menus": []
-        },
         {
           "date": "2026-12-26",
           "hours": null,
@@ -37,11 +32,6 @@ window.MENUS = {
       "campus": "Yliopistonranta",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/tietoteknia/",
       "days": [
-        {
-          "date": "2026-12-25",
-          "hours": "10:30–14:00",
-          "menus": []
-        },
         {
           "date": "2026-12-26",
           "hours": null,
