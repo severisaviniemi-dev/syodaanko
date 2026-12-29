@@ -1,5 +1,5 @@
 window.MENUS = {
-  "updated": "2026-12-28T10:32:08Z",
+  "updated": "2026-12-29T10:11:33Z",
   "restaurants": [
     {
       "id": "0436",
@@ -21,45 +21,6 @@ window.MENUS = {
       "campus": "Yliopistonranta",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/tietoteknia/",
       "days": [
-        {
-          "date": "2026-12-28",
-          "hours": "10:30–14:00",
-          "menus": [
-            {
-              "name": "LOUNAS BUFFA",
-              "price": "13,30€ / opisk.3,10 €",
-              "items": [
-                "Currylla maustettuja kukkakaalipyöryköitä - Aloo Gobi  (G, ILM, L, M, Veg, VS)",
-                "Paahdettua perunaa (*, G, ILM, L, M, Veg)",
-                "Ruohosipulijogurttia (*, A, G, ILM, L)"
-              ]
-            },
-            {
-              "name": "LOUNAS BUFFA",
-              "price": "13,30€ / opisk. 3,10 €",
-              "items": [
-                "Chilillä maustettua jauhelihapataa\n (*, A, L, M)",
-                "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "LOUNAS BUFFA",
-              "price": "13,30€ / opisk. 3,10€",
-              "items": [
-                "Kalapihvit  (A, L) ()",
-                "Tartarjogurttia\n (*, A, G, L)",
-                "Paahdettua perunaa (*, G, ILM, L, M, Veg)"
-              ]
-            },
-            {
-              "name": "JÄLKKÄRI",
-              "price": "Opisk. 1,80€",
-              "items": [
-                "Vaahtokarkkirahkaa & kinuskia (A, G, L)"
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "hours": "10:30–14:00",
