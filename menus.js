@@ -1,5 +1,5 @@
 window.MENUS = {
-  "updated": "2027-01-01T10:25:59Z",
+  "updated": "2027-01-02T09:43:10Z",
   "restaurants": [
     {
       "id": "0436",
@@ -21,11 +21,6 @@ window.MENUS = {
       "campus": "Yliopistonranta",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/tietoteknia/",
       "days": [
-        {
-          "date": "2027-01-01",
-          "hours": "10:30–14:00",
-          "menus": []
-        },
         {
           "date": "2027-01-02",
           "hours": null,
